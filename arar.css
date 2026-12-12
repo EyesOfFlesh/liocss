@@ -35,7 +35,8 @@ body {
 
 .topbar {
 	background: rgba(174, 167, 133, 0.78);
-	border: 2px dashed ;
+	border: none ;
+	border-top: none;
 	color: #FFFFFF;
 	border-radius: 5px;
 	font-family: 'Bebas Neue';

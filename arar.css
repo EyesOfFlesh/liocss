@@ -24,9 +24,9 @@ body {
 /* FEED ALL, PLAY ALL */
 
 .feature {
-	background: rgba(85, 79, 13, 0.75) !important;
-	color: rgba(177, 173, 126, 1) !important;
-	border: 5px dashed rgba(126, 123, 86, 1) !important;
+	background: rgba(92, 78, 10, 0.78) !important;
+	color: rgba(228, 226, 214, 0.78) !important;
+	border: 5px dashed rgba(46, 39, 5, 0.761) !important;
 	border-radius: 5px !important;
 }
 
@@ -34,12 +34,11 @@ body {
 /* TOPBAR ("Welcome back, ___"), NAVBAR (Den/Crossroads/Etc.) */
 
 .topbar {
-	background: rgba(69, 74, 78, 0.7);
-	border: none;
-	border-top: dashed;
+	background: rgba(174, 167, 133, 0.78);
+	border: 2px dashed ;
 	color: #FFFFFF;
 	border-radius: 5px;
-	font-family: 'Liu Jian Mao Cao', cursive;
+	font-family: 'Bebas Neue';
 }
 
 .navbar {

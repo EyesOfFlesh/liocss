@@ -25,7 +25,7 @@ body {
 
 .feature {
 	background: rgba(61, 52, 7, 0.78) !important;
-	color: rgba(174, 167, 133, 0.78) !important;
+	color: rgba(201, 196, 173, 0.78) !important;
 	border: 5px dashed rgba(46, 39, 5, 0.761) !important;
 	border-radius: 5px !important;
 }
@@ -37,7 +37,7 @@ body {
 	background: rgba(46, 39, 5, 0.78);
 	border: none ;
 	border-top: none;
-	color: #FFFFFF;
+	color: rgba(201, 196, 173, 0.78);
 	border-radius: 5px;
 	font-family: 'Bebas Neue';
 }
@@ -51,7 +51,8 @@ body {
 }
 
 .navbar li a {
-	color: #FFFFFF !important;
+	color: rgba(201, 196, 173, 0.78) !important;
+	font-weight: 600;
 }
 
 /* NAVBAR HOVER COLOR */

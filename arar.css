@@ -58,6 +58,7 @@ body {
 	font-weight: 600;
 	border: 3px dashed rgba(119, 108, 51, 0.78);
 	border-top: none;
+	border-bottom: none;
 }
 
 /* NAVBAR HOVER COLOR */

@@ -86,7 +86,7 @@ body {
 	background: rgba(174, 167, 133, 0.651) ;
 }
 .breadcrumb a {
-	color:rgba(228, 226, 214, 0.78);
+	color:red;
 }
 
 .breadcrumb .active {
@@ -102,7 +102,7 @@ body {
 	color: rgba(222, 172, 161, 0.925);
 }
 .alert a {
-	rgba(171, 136, 128, 0.925)
+	color: rgba(171, 136, 128, 0.925);
 }
 
 .alert-warning,

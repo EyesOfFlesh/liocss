@@ -23,9 +23,9 @@ body {
 /* FEED ALL, PLAY ALL */
 
 .feature {
-	background: rgba(0, 0, 0, 0.6) !important;
-	color: #FFFFFF !important;
-	border: none !important;
+	background: rgba(52, 48, 1, 0.69) !important;
+	color: rgba(177, 173, 126, 1) !important;
+	border: 2px dashed rgba(126, 123, 86, 1) !important;
 	border-radius: 5px !important;
 }
 

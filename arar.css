@@ -48,11 +48,13 @@ body {
 	font-family: 'Bebas Neue';
 	color: rgba(201, 196, 173, 0.78);
 	border-radius: 5px;
+	background-hover:
 }
 
 .navbar li a {
 	color: rgba(201, 196, 173, 0.78) !important;
 	font-weight: 600;
+	background: red;
 }
 
 /* NAVBAR HOVER COLOR */

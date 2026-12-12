@@ -16,7 +16,7 @@ body {
 	background: url('https://i.ibb.co/yBnZNwsF/igexport-DW-Dqm8jd6h.jpg') center center fixed;
 	background-size: 100%;
 	font-family: 'Bebas Neue';
-	color: rgba(36, 33, 0, 1);
+	color: rgb(36, 33, 0);
     background_repeat: none;
 }
 
@@ -24,8 +24,8 @@ body {
 /* FEED ALL, PLAY ALL */
 
 .feature {
-	background: rgba(92, 78, 10, 0.78) !important;
-	color: rgba(228, 226, 214, 0.78) !important;
+	background: rgba(61, 52, 7, 0.78) !important;
+	color: rgba(174, 167, 133, 0.78) !important;
 	border: 5px dashed rgba(46, 39, 5, 0.761) !important;
 	border-radius: 5px !important;
 }

@@ -44,16 +44,19 @@ body {
 
 .navbar {
 	background: rgba(46, 39, 5, 0.78);
-	border: 5px dashed rgba(15, 13, 2, 0.78);
+	border: 5px dashed rgba(119, 108, 51, 0.78);
 	font-family: 'Bebas Neue';
 	color: rgba(201, 196, 173, 0.78);
 	border-radius: 5px;
-	background-hover:
+	border-right: none;
+	border-left: none;
+	border-top: none;
 }
 
 .navbar li a {
 	color: rgba(77, 65, 8, 0.78)!important;
 	font-weight: 600;
+	border: 5px dashed red;
 }
 
 /* NAVBAR HOVER COLOR */

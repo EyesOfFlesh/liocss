@@ -80,18 +80,18 @@ body {
 
 /* LEFT SIDE */
 .col-md-9 {
-	background: green;
+	
 }
 
 
 /* BREADCRUMB (Home / Den) */
 
 .breadcrumb {
-	background: rgba(3, 22, 27, 0.6);
+	background: green ;
 }
 
 .breadcrumb .active {
-	color: #FFFFFF;
+	background: blue ;
 }
 
 

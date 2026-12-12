@@ -68,14 +68,14 @@ body {
 /* RIGHT SIDE */
 .container.main {
 	background: rgba(31, 26, 3, 0.78);
-	border: 2px dashed rgba(99, 90, 43, 0.78) !important;
+	border: 5px dashed rgba(99, 90, 43, 0.78) !important;
 	box-shadow: none;
 	border-radius: 5px;
 }
 
 /* LEFT SIDE */
 .col-md-9 {
-	background: red;
+	background: rgba(46, 39, 5, 0.78);
 }
 
 

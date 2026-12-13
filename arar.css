@@ -116,8 +116,8 @@ body {
 
 .feature,
 div.left {
-	background: red;
-	border: none;
+	background: rgba(146, 137, 92, 0.761);
+	border: 5px dashed rgba(61, 52, 7, 0.761);
 }
 
 

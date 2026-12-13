@@ -8,14 +8,14 @@
 
 /* FONT (From Google Fonts) */
 
-@import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Space+Grotesk:wght@300..700&display=swap');
 
 /* BACKGROUND */
 
 body {
 	background: url('https://i.ibb.co/yBnZNwsF/igexport-DW-Dqm8jd6h.jpg') center center fixed;
 	background-size: 100%;
-	font-family: 'Bebas Neue';
+	font-family: 'Space Grotesk';
 	color: rgba(201, 196, 173, 0.78);
     background-repeat: no-repeat;
 }
@@ -39,13 +39,13 @@ body {
 	border-top: none;
 	color: rgba(201, 196, 173, 0.78);
 	border-radius: 5px;
-	font-family: 'Bebas Neue';
+	font-family: 'Space Grotesk';
 }
 
 .navbar {
 	background: rgba(46, 39, 5, 0.78);
 	;
-	font-family: 'Bebas Neue';
+	font-family: 'Space Grotesk';
 	border-radius: 5px;
 	border-right: none;
 	border-left: none;

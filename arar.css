@@ -116,7 +116,7 @@ body {
 
 .feature,
 div.left {
-	background: rgba(146, 137, 92, 0.647);
+	background: rgba(146, 137, 92, 0.407);
 	border: 5px dashed rgba(61, 52, 7, 0.761);
 }
 
@@ -127,24 +127,24 @@ div.left {
 	background: rgba(146, 137, 92, 0.507) !important;
 	box-shadow: none !important;
 	border: 5px dashed rgba(146, 137, 92, 0.647) !important;
-	color: rgba(92, 78, 10, 0.761) !important;
+	color: rgba(49, 46, 31, 0.482)) !important;
 }
 
 /* ENERGY BAR BACKGROUND */
 .progress {
-	background: rgba(0, 0, 0, 0.6);
-	color: #FFFFFF !important;
+	background: rgb(0, 1, 1, 0);
+	color: rgba(210, 206, 187, 0.761) !important;
 }
 
 /* ENERGY BAR TEXT */
 .progress div {
-	color: #FFFFFF !important;
+	color: rgba(210, 206, 187, 0.761) !important;
 }
 
 /* ENERGY BAR COLOR */
 .progress-bar {
-	background: rgba(208, 204, 203, 0.5);
-	color: #FFFFFF !important;
+	background: rgb(119, 108, 51);
+	color: rgb(187, 182, 153) !important;
 }
 
 

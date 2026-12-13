@@ -17,7 +17,7 @@ body {
 	background-size: 100%;
 	font-family: 'Space Grotesk';
 	color: rgba(201, 196, 173, 0.78);
-    background-repeat: no-repeat;
+    background-repeat: repeat;
 }
 
 
@@ -127,7 +127,7 @@ div.left {
 	background: rgba(146, 137, 92, 0.507) !important;
 	box-shadow: none !important;
 	border: 5px dashed rgba(146, 137, 92, 0.647) !important;
-	color: rgba(49, 46, 31, 0.762) !important;
+	color: rgba(201, 196, 173, 0.761) !important;
 }
 
 /* ENERGY BAR BACKGROUND */
@@ -146,17 +146,25 @@ div.left {
 	background: rgb(119, 108, 51);
 	color: rgba(187, 182, 153, 0.769) !important;
 }
+.b floatright{
+	color: rgba(201, 196, 173, 0.761);
+	font-weight: 600;
+}
+.b floatleft{
+	color: rgba(201, 196, 173, 0.761);
+	font-weight: 600;
+}
 
 
 /* CHAT */
 
 .s-chat-message:nth-child(even) {
-	background: #red !important;
+	background: green !important;
 	border: none !important;
 }
 
 .s-chat-message:nth-child(odd) {
-	background: #14242A !important;
+	background: blue !important;
 	border: none !important;
 }
 

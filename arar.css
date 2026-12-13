@@ -159,13 +159,13 @@ div.left {
 /* CHAT */
 
 .s-chat-message:nth-child(even) {
-	background: green !important;
-	border: none !important;
+	background: rgba(61, 52, 7, 0.761) !important;
+	border: 5px dashed rgba(61, 52, 7, 0.761) !important;
 }
 
 .s-chat-message:nth-child(odd) {
-	background: blue !important;
-	border: none !important;
+	background: rgba(174, 167, 133, 0.761) !important;
+	border: 5px dashed rgba(174, 167, 133, 0.761)  !important;
 }
 
 /* PINNED MESSAGE */

@@ -127,7 +127,7 @@ div.left {
 	background: rgba(146, 137, 92, 0.507) !important;
 	box-shadow: none !important;
 	border: 5px dashed rgba(146, 137, 92, 0.647) !important;
-	color: rgba(49, 46, 31, 0.482)) !important;
+	color: rgba(49, 46, 31, 0.762) !important;
 }
 
 /* ENERGY BAR BACKGROUND */
@@ -144,14 +144,14 @@ div.left {
 /* ENERGY BAR COLOR */
 .progress-bar {
 	background: rgb(119, 108, 51);
-	color: rgb(187, 182, 153) !important;
+	color: rgba(187, 182, 153, 0.769) !important;
 }
 
 
 /* CHAT */
 
 .s-chat-message:nth-child(even) {
-	background: #14242A !important;
+	background: #red !important;
 	border: none !important;
 }
 

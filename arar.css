@@ -133,7 +133,7 @@ div.left {
 /* ENERGY BAR BACKGROUND */
 .progress {
 	background: rgb(0, 1, 1, 0);
-	color: rgba(210, 206, 187, 0.761) !important;
+	color: rgb(210, 206, 187) !important;
 }
 
 /* ENERGY BAR TEXT */
@@ -334,11 +334,11 @@ a:hover {
 }
 
 .Box1 {
-	float: left;
+    float: left;
 	background: rgba(69, 74, 78, 0.7);
-	color: #FFFFFF ;
+	color: rgba(201, 196, 173, 0.987);
 	padding: 15px;
-	border: none;
+	border: 5px dashed rgba(146, 137, 92, 0.647);
 	border-radius: 5px;
 	margin: 5px;
 	height: 300px;
@@ -355,10 +355,10 @@ a:hover {
 
 .Box2 {
 	float: left;
-	background: rgba(69, 74, 78, 0.7);
-	color: #FFFFFF ;
+	background: green;
+	color: rgba(201, 196, 173, 0.987);
 	padding: 15px;
-	border: none;
+	border: 5px dashed rgba(146, 137, 92, 0.647);
 	border-radius: 5px;
 	margin: 5px;
 	height: 300px;

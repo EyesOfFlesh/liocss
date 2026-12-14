@@ -86,11 +86,11 @@ body {
 	background: rgba(174, 167, 133, 0.651) ;
 }
 .breadcrumb a {
-	color:red;
+	color:blue;
 }
 
 .breadcrumb .active {
-	color:rgba(201, 196, 173, 0.78);
+	color:rgba(137, 121, 40, 0.81);
 }
 
 
@@ -116,7 +116,7 @@ body {
 
 .feature,
 div.left {
-	background: rgba(146, 137, 92, 0.407);
+	background: rgba(146, 137, 92, 0.677);
 	border: 5px dashed rgba(61, 52, 7, 0.761);
 }
 
@@ -127,7 +127,7 @@ div.left {
 	background: rgba(146, 137, 92, 0.507) !important;
 	box-shadow: none !important;
 	border: 5px dashed rgba(146, 137, 92, 0.647) !important;
-	color: rgba(201, 196, 173, 0.987) !important;
+	color: rgba(137, 121, 40, 0.81) !important;
 }
 
 /* ENERGY BAR BACKGROUND */
@@ -159,28 +159,28 @@ div.left {
 /* CHAT */
 
 .s-chat-message:nth-child(even) {
-	background: rgba(61, 52, 7, 0.761) !important;
+	background: rgba(61, 52, 7, 0.561) !important;
 	border: 5px dashed rgba(61, 52, 7, 0.761) !important;
 }
 
 .s-chat-message:nth-child(odd) {
-	background: rgba(174, 167, 133, 0.761) !important;
+	background: rgba(174, 167, 133, 0.561) !important;
 	border: 5px dashed rgba(174, 167, 133, 0.761)  !important;
 }
 
 /* PINNED MESSAGE */
 .s-chat-message__pinned {
-	background: rgba(69, 74, 78, 0.7) !important;
-	color: #2F373C !important;
-	border: none !important;
+	background: rgba(220, 203, 116, 0.81) !important;
+	color: rgb(116, 101, 29) !important;
+	border: 10px dashed rgb(116, 101, 29) !important;
 }
 
 .s-chat-message_timestamp {
-	color: #2F373C !important;
+	color: rgb(187, 178, 128) !important;
 }
 
 div#chatMessageContainer {
-	border: none !important;
+	border: 5px dashed red !important;
 }
 
 /* CURRENT CHANNEL TAB (MAIN, SALES, ETC.) */

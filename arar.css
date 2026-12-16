@@ -55,7 +55,7 @@ body {
 .navbar li a {
 	color: rgba(174, 167, 133, 0.78)!important;
 	font-weight: 600;
-	border: 3px dashed rgba(119, 108, 51, 0.78);
+	border: 5px dashed rgba(119, 108, 51, 0.78);
 	border-top: none;
 	border-bottom: none;
 }
@@ -172,7 +172,7 @@ div.left {
 .s-chat-message__pinned {
 	background: rgba(220, 203, 116, 0.81) !important;
 	color: rgb(116, 101, 29) !important;
-	border: 10px dashed rgb(116, 101, 29) !important;
+	border: 5px dashed rgb(116, 101, 29) !important;
 }
 
 .s-chat-message_timestamp {
@@ -180,7 +180,7 @@ div.left {
 }
 
 div#chatMessageContainer {
-	border: 5px dashed red !important;
+	border: 5px dashed rgba(174, 167, 133, 0.761)!important;
 }
 
 /* CURRENT CHANNEL TAB (MAIN, SALES, ETC.) */
